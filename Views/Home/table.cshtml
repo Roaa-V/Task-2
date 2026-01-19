@@ -1,0 +1,44 @@
+﻿@{
+    ViewData["Title"] = "Home table";
+}
+
+@{
+    Layout = "SidebarLayout";
+}
+
+
+<div class="container-fluid mt-4">
+<h1 class="display-4">Users List</h1>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <td>Username</td>
+            <td>Age</td>
+            <td>Email</td>
+        </tr>
+    </thead>
+    <tbody>
+
+            @{
+                var users = new[]
+                {
+                        new { Username = "Abdallah", Age = 28, Email = "Abdallah@gmail.com" },
+                        new { Username = "sura", Age = 29, Email = "sura@gmail.com" },
+                        new { Username = "salah", Age = 30, Email = "salah@gmail.com" }
+                        };
+            }
+
+            @foreach (var user in users)
+            {
+                <tr>
+                    <td>@user.Username</td>
+                    <td>@user.Age</td>
+                    <td>@user.Email</td>
+                </tr>
+            }
+
+
+    </tbody>
+</table>
+    </div>
